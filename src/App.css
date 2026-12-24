@@ -1,0 +1,87 @@
+
+.herosection {
+  background-image: url('./assets/herobckgrnd.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 600px;
+  color: white;
+}
+
+.body-one {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.service-card-container {
+  text-align: center;
+  width: 300px;
+  padding: 20px;
+}
+
+.service-card-container img {
+  width: 150px;
+}
+
+.show-card-right {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px;
+  min-height: 500px;
+}
+
+.show-card-right div {
+  width: 50%;
+}
+
+.show-card-right img {
+  width: 50%;
+}
+
+.show-card-left {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px;
+  min-height: 500px;
+}
+
+.show-card-left div {
+  width: 50%;
+}
+
+.show-card-left img {
+  width: 50%;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  background-color: #222;
+  color: white;
+  padding: 40px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer li {
+  margin-bottom: 10px;
+}
+
+.copyright {
+  width: 100%;
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid gray;
+  padding-top: 20px;
+}
